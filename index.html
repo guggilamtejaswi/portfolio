@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guggilam Tejaswi | Portfolio</title>
+  <style>
+    /* Google Fonts */
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fdfdfd;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(120deg, #4CAF50, #2E7D32);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    header p {
+      font-size: 18px;
+      margin: 10px 0;
+    }
+    header a {
+      color: #fff;
+      margin: 0 10px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 6px;
+      background: rgba(255,255,255,0.2);
+      transition: all 0.3s;
+      text-decoration: none;
+    }
+    header a:hover {
+      background: #fff;
+      color: #2E7D32;
+    }
+
+    /* Section */
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    h2 {
+      color: #2E7D32;
+      font-size: 26px;
+      margin-bottom: 20px;
+      position: relative;
+      display: inline-block;
+    }
+    h2::after {
+      content: '';
+      display: block;
+      width: 60%;
+      height: 3px;
+      background: #4CAF50;
+      margin-top: 6px;
+      border-radius: 2px;
+    }
+
+    /* Cards */
+    .card {
+      background: #fff;
+      padding: 25px;
+      margin: 20px 0;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    }
+
+    /* Lists */
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 10px 0;
+      padding-left: 25px;
+      position: relative;
+    }
+    ul li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: #4CAF50;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    /* Projects */
+    .project a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 16px;
+      background: linear-gradient(120deg, #4CAF50, #2E7D32);
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+    .project a:hover {
+      background: #1b5e20;
+      transform: scale(1.05);
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>GUGGILAM TEJASWI</h1>
+    <p>Aspiring Data Scientist | Artificial Intelligence & Data Science</p>
+    <p>
+      <a href="https://in.linkedin.com/in/guggilam-tejaswi-30a400290" target="_blank">LinkedIn</a> 
+      <a href="https://github.com/guggilamtejaswi" target="_blank">GitHub</a> 
+      <a href="https://drive.google.com/file/d/1sAXOLz3xpecohVanMIkMakinCzsr2fj8/view?usp=drive_link" target="_blank">Resume</a>
+    </p>
+  </header>
+
+  <!-- About Me -->
+  <section>
+    <h2>About Me</h2>
+    <div class="card">
+      <p>Hello! I am <b>Guggilam Tejaswi</b>, a final-year Artificial Intelligence & Data Science student at 
+         <b>Seshadri Rao Gudlavalleru Engineering College</b>.  
+         I am passionate about <b>Data Science, Machine Learning, and Analytics</b>.  
+         My goal is to build impactful solutions using technology.</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <h2>Skills</h2>
+    <div class="card">
+      <ul>
+        <li>Programming: Python, Java, C</li>
+        <li>Web: HTML, CSS, JavaScript</li>
+        <li>Data: SQL, Pandas, NumPy, Matplotlib, Scikit-learn</li>
+        <li>Tools: Git, VS Code, Jupyter, Tableau, Power BI, Excel</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section>
+    <h2>Projects</h2>
+    <div class="card project">
+      <h3>IPO Return Value Prediction</h3>
+      <p>Trained a machine learning model to predict IPO return values in the stock market.</p>
+      <p><b>Tech Used:</b> Python, Machine Learning</p>
+      <a href="https://github.com/guggilamtejaswi/IPO-Return-Value-Prediction" target="_blank">View Project</a>
+    </div>
+    <div class="card project">
+      <h3>Data Analytics with Tableau on Toys Crafts Tales</h3>
+      <p>Collected and preprocessed toy data using SQL. Built visualizations, stories, and dashboards using Tableau.</p>
+      <p><b>Tech Used:</b> SQL, Tableau</p>
+      <a href="https://github.com/guggilamtejaswi/Toys-Craft-Tales-Project" target="_blank">View Project</a>
+    </div>
+    <div class="card project">
+      <h3>Web Scraping Using AI</h3>
+      <p>Scraped data from websites, trained models with ML algorithms, and created visualizations.</p>
+      <p><b>Tech Used:</b> Python, Machine Learning, Seaborn, Pandas, Matplotlib</p>
+      <a href="https://github.com/guggilamtejaswi/webscraping-AI" target="_blank">View Project</a>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section>
+    <h2>Education</h2>
+    <div class="card">
+      <ul>
+        <li>B.Tech in AI & DS, Seshadri Rao Gudlavalleru Engineering College (2022–2026)</li>
+        <li>Intermediate, Sri Nagarjuna Junior College (2020–2022)</li>
+        <li>Tenth, Dr. K.K.R Gowtham (2020)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section>
+    <h2>Certifications</h2>
+    <div class="card">
+      <ul>
+        <li>Data Analytics with Tableau – Smart Bridge</li>
+        <li>Java (Basic) – HackerRank</li>
+        <li>Web Development – Bist Technologies</li>
+        <li>Getting Started with Data – IBM</li>
+        <li>Programming Essentials in Python – Cisco</li>
+        <li>Python (Basic) – HackerRank</li>
+        <li>Python Basics for Data Science – IBM (edX)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section>
+    <h2>Contact</h2>
+    <div class="card">
+      <p>Email: <a href="mailto:tejaguggilam1234@gmail.com">tejaguggilam1234@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Guggilam Tejaswi | Portfolio</p>
+  </footer>
+
+</body>
+</html>
